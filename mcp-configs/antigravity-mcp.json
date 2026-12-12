@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "normato-sandbox": {
+      "serverUrl": "https://sandbox.normato.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NORMATO_SANDBOX_KEY}"
+      }
+    }
+  }
+}

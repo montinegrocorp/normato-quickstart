@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.normato/normato-mcp",
+  "title": "Normato — Official Brazilian Data MCP (CNPJ, KYB, Tax Reform LC 214, PNCP & CEP)",
+  "description": "Official Brazil data via MCP: 74.37M RFB CNPJs (MEI-safe), KYB, LC 214 tax, PNCP and IBGE CEP.",
+  "version": "0.8.0",
+  "websiteUrl": "https://www.normato.io/para-agentes-ia",
+  "repository": {
+    "url": "https://github.com/montinegrocorp/normato-quickstart",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.normato.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Normato production API key in Bearer format (prefix live_*). Create an account at https://www.normato.io/conta.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "Production API key (prefix live_*).",
+              "format": "string",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "live_your_key_here"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://sandbox.normato.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Normato free sandbox API key in Bearer format (prefix sbx_*). Instant signup with 50 promotional credits at https://www.normato.io/conta.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {sandbox_key}",
+          "variables": {
+            "sandbox_key": {
+              "description": "Free sandbox API key (prefix sbx_*).",
+              "format": "string",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "sbx_your_key_here"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

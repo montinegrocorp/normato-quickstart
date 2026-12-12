@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "normato-sandbox": {
+      "type": "http",
+      "url": "https://sandbox.normato.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NORMATO_SANDBOX_KEY}"
+      }
+    },
+    "normato-prod": {
+      "type": "http",
+      "url": "https://mcp.normato.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NORMATO_LIVE_KEY}"
+      }
+    }
+  }
+}
